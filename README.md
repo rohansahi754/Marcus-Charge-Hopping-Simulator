@@ -26,7 +26,7 @@ In an ordered crystal such as silicon, electrons spread over many atoms. In an a
 
 Marcus theory combines them into a rate for a hop that changes the energy by ΔE:
 
-$$k = \frac{2\pi}{\hbar}\,\frac{J^2}{\sqrt{4\pi\lambda kT}}\,\exp\left[-\frac{(\lambda+\Delta E)^2}{4\lambda kT}\right]$$
+$$k = \frac{2\pi}{\hbar} \frac{J^2}{\sqrt{4\pi\lambda kT}} \exp\left[-\frac{(\lambda+\Delta E)^2}{4\lambda kT}\right]$$
 
 ![Marcus rate](figures/1_marcus_rate.png)
 
